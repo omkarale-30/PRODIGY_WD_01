@@ -1,0 +1,71 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Fixed Navbar */
+#navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: transparent;
+    color: white;
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+
+/* Scrolled State */
+#navbar.scrolled {
+    background: #222;
+    padding: 15px 50px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Logo */
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Navigation Links */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+/* Hover Effect */
+.nav-links a:hover {
+    color: #00d9ff;
+    transform: scale(1.1);
+}
+
+/* Sections for scrolling */
+.section {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #4e73df, #1cc88a);
+    color: white;
+    font-size: 32px;
+    padding-top: 80px;
+}
+
+.section.dark {
+    background: #333;
+}
